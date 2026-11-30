@@ -23,6 +23,17 @@ Este repositório documenta o sistema. **Não contém o código-fonte.** O objet
 - [Operação: tarefas, backup, implantação e testes](docs/operacao.md)
 - [Decisões técnicas](docs/decisoes.md)
 
+## Telas
+
+Capturas de uma instância de demonstração com dados totalmente inventados.
+
+![Visão geral](docs/imagens/01-visao-geral.png)
+![Patrimônio](docs/imagens/02-patrimonio.png)
+![Estoque por setor](docs/imagens/03-estoque.png)
+![Cofre de acessos](docs/imagens/04-cofre.png)
+![Administração de usuários](docs/imagens/05-administracao-usuarios.png)
+![Versão para celular](docs/imagens/07-patrimonio-celular.png)
+
 ## Números
 
 - Mais de 380 testes automatizados, executados a cada alteração.
